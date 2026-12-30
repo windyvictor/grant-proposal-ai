@@ -2,44 +2,26 @@
 
 English | [中文](README.cn.md) · [Research Skillbox](https://github.com/windyvictor/research-skillbox)
 
-A grant and research-proposal writing skill for rationale, research content, technical routes, novelty, feasibility, prior work, expected outcomes, abstracts, and budgets.
+Argument building, revision and compliance checks for Chinese research grant proposals: the National Natural Science Foundation of China (NSFC), the National Social Science Fund of China (NSSFC), and provincial programs.
 
-## Why this skill
+## What it does
 
-A strong proposal is not a set of polished sections. It is one connected argument: the problem motivates the objectives, the objectives decompose into research tasks, each task has a method and validation route, and the available foundation makes the plan credible.
+- Straightens the argument from research question to known results, gap, planned work and feasibility before editing prose
+- Follows the revised 2026 NSFC outline, with specific guidance for theorem-based projects in mathematics and optimization
+- Checks outline, eligibility, application limits, budget and application codes against the call for the relevant year
+- Helps prepare the required statement on the use of generative AI
 
-### What you get
-
-- A question–objective–task–method–evidence map before prose is expanded
-- Drafts for the rationale, research content, technical route, novelty, feasibility, abstract, and budget explanation
-- A clear distinction between verified prior work and planned future work
-- A compliance checklist tied to the actual funder, year, category, and template
-
-**Workflow:** identify the current call → map the research argument → draft the requested section → test internal alignment → list unresolved compliance items.
-
-## Use it for
-
-- Drafting or revising a complete proposal
-- Improving one proposal section
-- Designing a research plan and validation strategy
-- Checking the current call, template, and submission constraints
-- Adapting structured prompt patterns to the user's real materials
-
-## Current-call discipline
-
-Formal compliance depends on the funder, year, program category, current template, and institutional process. Numbers found in older books—word limits, budget ratios, project duration, item counts, or title rules—are historical examples until verified against the current call.
+NSFC does not allow proposals generated directly by generative AI. The skill works from the applicant's own draft: it diagnoses, outlines and revises paragraph by paragraph. Without a draft, it asks questions and returns a paragraph plan.
 
 ## Contents
 
-- `SKILL.md`: task routing and integrity constraints
-- `references/current-call-check.md`: call and template verification
-- `references/proposal-writing-guide.md`: book-derived writing guidance and prompt patterns
-- `references/research-plan-design.md`: question-method-evidence alignment
-- `evals/`: behavioral cases
-
-## Core rule
-
-Never invent prior work, publications, data, policy, or results. Planned experiments stay in the future tense. When the current guide is unavailable, deliver a research-argument draft and list the unresolved compliance items.
+- `SKILL.md`: routing by funder, limits on AI drafting, delivery rules
+- `references/nsfc-writing.md`: how to write each NSFC section
+- `references/nsfc-rules-2026.md`: NSFC requirements for 2026, replaced every year
+- `references/proposal-writing-guide.md`: NSSFC guidance and prompts adapted from a 2024 book
+- `references/research-plan-design.md`: mapping questions to methods, materials and validation
+- `references/current-call-check.md`: checks for other funders
+- `evals/`: test cases for maintenance, not yet run
 
 ## Install
 
@@ -50,5 +32,4 @@ ln -s "$PWD/grant-proposal-ai" ~/.agents/skills/grant-proposal-ai
 
 ## License
 
-MIT. Referenced books, calls, and official materials retain their original rights.
-
+MIT. Referenced books, calls and official materials retain their original rights.
